@@ -1,11 +1,11 @@
 
 # Hi, I'm Daniel Felipe López Escobar 👋
 
-Mechatronics Engineer from Bogotá, Colombia. I design, build, and program **open-source mobile robots**  end-to-end with **ROS 2**, from CAD and embedded firmware to simulation and HRI  interfaces. I also care deeply about building the robotics community in Latin America.
+Mechatronics Engineer and Roboticist from Bogotá, Colombia. I design, build, and program **open-source mobile robots**  end-to-end with **ROS 2**, from CAD and embedded firmware to simulation and HRI interfaces. I also care deeply about building the robotics community in Latin America.
 
 - Currently working @ LG CNS Colombia as a Developer Engineer.
 - Lighting talk speaker at **ROSCon 2023** (New Orleans, Diversity Scholar), **ROSCon 2024** (Odense) & **ROSCon 2026** (Toronto).  
-- Former President of **IEEE RAS Javeriana** (5 semesters, 2022–2025).
+- Former President of **IEEE RAS Javeriana St. Ch.** (5 semesters, 2022–2025).
 
 ---
 
@@ -73,16 +73,14 @@ Projects developed by community members during this period:
 
 ### ROS MeetUp Colombia
 
-Co-organizer of the **ROS MeetUp series in Colombia** — bringing together the local ROS/ROS 2 community 
-for talks, workshops, and demos.
+Co-organizer of the **ROS MeetUp series in Colombia**, bringing together the local ROS/ROS 2 community for talks, workshops, and demos.
 
 | Event | Links |
 |---|---|
 | ROS MeetUp Bogotá 2024 | [Event](https://luma.com/2d0wgyek) · [Recording](https://www.youtube.com/watch?v=R7_KEe0JQ5I) |
 | ROS MeetUp Cali 2025 | [Event](https://luma.com/7x7m42nh) · [Recording](https://www.youtube.com/live/UwQX6fAYAR8) |
 | ROS MeetUp Bogotá 2025 | [Event](https://luma.com/h5zsexaf) · [Recording](https://www.youtube.com/live/ugitw5Skmqs) |
-
-Stay tuned as we are planning the next events.
+| ROS MeetUP Medellín 2026 | [Day 1](https://luma.com/tg8jbbw9) · [Day 2](https://luma.com/jgr9l4dy) |
 
 ### ROSCon (Robot Operating System Conference)
 
